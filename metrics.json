@@ -1,5 +1,5 @@
 {
-  "collection_duration_seconds": 19.040676593780518,
+  "collection_duration_seconds": 25.041147232055664,
   "commit_message": "tokenizers<1: chromadb's default embedding function fails with 1.0\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
   "commit_sha": "f282e8a869d396350ae82ab65e9c7d0a6888147c",
   "metrics": {
@@ -11,31 +11,19 @@
       "statements_total": 0
     },
     "umpyre_stats": {
-      "comment_lines": 86786,
-      "comment_lines_ratio": 0.038050467092216676,
-      "docs_lines": 310870,
-      "empty_lines": 330649,
-      "empty_lines_ratio": 0.14496979805008126,
-      "errors": [
-        "_adapters.py: invalid syntax. Perhaps you forgot a comma? (_adapters.py, line 95)",
-        "_param_types.py: invalid syntax (_param_types.py, line 100)",
-        "_shape.py: invalid syntax (_shape.py, line 4)",
-        "_dtype_like.py: invalid syntax (_dtype_like.py, line 21)",
-        "_nbit.py: invalid syntax (_nbit.py, line 6)",
-        "_char_codes.py: invalid syntax (_char_codes.py, line 3)",
-        "_array_like.py: invalid syntax (_array_like.py, line 15)",
-        "_scalars.py: invalid syntax (_scalars.py, line 7)",
-        "mypy_plugin.py: invalid syntax (mypy_plugin.py, line 118)"
-      ],
-      "files_analyzed": 5131,
-      "function_lines": 1249129,
-      "function_lines_ratio": 0.5476683095019188,
-      "mean_lines_per_function": 19.200826979832758,
-      "num_classes": 9314,
-      "num_functions": 65056,
+      "comment_lines": 110691,
+      "comment_lines_ratio": 0.038894177099902914,
+      "docs_lines": 495671,
+      "empty_lines": 439383,
+      "empty_lines_ratio": 0.15438870564622817,
+      "files_analyzed": 6092,
+      "function_lines": 1695698,
+      "function_lines_ratio": 0.5958278299044292,
+      "mean_lines_per_function": 18.917600071399885,
+      "num_classes": 11569,
+      "num_functions": 89636,
       "pypi_version": "0.1.8",
-      "total_errors": 9,
-      "total_lines": 2280813
+      "total_lines": 2845953
     },
     "wily": {
       "cyclomatic_avg": 0.0,
@@ -54,6 +42,6 @@
   },
   "python_version": "3.10",
   "schema_version": "1.0",
-  "timestamp": "2026-12-23T15:44:27.954558Z",
+  "timestamp": "2026-12-23T15:44:34.177457Z",
   "workflow_status": {}
 }
