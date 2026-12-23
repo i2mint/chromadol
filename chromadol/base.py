@@ -75,6 +75,8 @@ class ChromaCollection(MutableMapping):
         return not isinstance(k, str) or bool(found_ids)
 
     def __setitem__(self, k: str, v: dict | str):
+        if isinstance(v, str):
+            v = {"documents": v}
         return self.collection.upsert(k, **v)
 
     def __delitem__(self, k: str):
