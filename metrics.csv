@@ -1,6 +1,6 @@
 metric,value
 schema_version,1.0
-timestamp,2026-12-23T16:01:17.486846Z
+timestamp,2026-12-23T16:01:23.412550Z
 commit_sha,95e1c80ddea32306f8bc7653ed58e1ee970ed9b1
 commit_message,"A string can be written as a record's document (#9)
 
@@ -38,4 +38,4 @@ metrics.coverage.branch_coverage,0.0
 metrics.coverage.statements_covered,0
 metrics.coverage.statements_total,0
 metrics.coverage.error,No coverage file found
-collection_duration_seconds,1.2315080165863037
+collection_duration_seconds,1.04182767868042
