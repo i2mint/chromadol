@@ -1,26 +1,24 @@
 metric,value
 schema_version,1.0
-timestamp,2026-12-23T15:48:22.493672Z
+timestamp,2026-12-23T15:48:32.524963Z
 commit_sha,98dc3d1426c18d5fdb7c423085de801895ea3d9a
 commit_message,"An absent id is a KeyError; tokenizers<1 (#8)
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
 python_version,3.10
-metrics.umpyre_stats.num_functions,65056
-metrics.umpyre_stats.num_classes,9314
-metrics.umpyre_stats.total_lines,2280824
-metrics.umpyre_stats.empty_lines,330651
-metrics.umpyre_stats.comment_lines,86787
-metrics.umpyre_stats.docs_lines,310880
-metrics.umpyre_stats.function_lines,1249139
-metrics.umpyre_stats.empty_lines_ratio,0.14496997576314524
-metrics.umpyre_stats.comment_lines_ratio,0.03805072201976128
-metrics.umpyre_stats.function_lines_ratio,0.5476700525774896
-metrics.umpyre_stats.mean_lines_per_function,19.20098069355632
-metrics.umpyre_stats.files_analyzed,5131
+metrics.umpyre_stats.num_functions,89636
+metrics.umpyre_stats.num_classes,11569
+metrics.umpyre_stats.total_lines,2845964
+metrics.umpyre_stats.empty_lines,439385
+metrics.umpyre_stats.comment_lines,110692
+metrics.umpyre_stats.docs_lines,495681
+metrics.umpyre_stats.function_lines,1695708
+metrics.umpyre_stats.empty_lines_ratio,0.1543888116645186
+metrics.umpyre_stats.comment_lines_ratio,0.03889437814392593
+metrics.umpyre_stats.function_lines_ratio,0.595829040704661
+metrics.umpyre_stats.mean_lines_per_function,18.917711633718596
+metrics.umpyre_stats.files_analyzed,6092
 metrics.umpyre_stats.pypi_version,0.1.8
-metrics.umpyre_stats.errors,"['_adapters.py: invalid syntax. Perhaps you forgot a comma? (_adapters.py, line 95)', '_param_types.py: invalid syntax (_param_types.py, line 100)', '_shape.py: invalid syntax (_shape.py, line 4)', '_dtype_like.py: invalid syntax (_dtype_like.py, line 21)', '_nbit.py: invalid syntax (_nbit.py, line 6)', '_char_codes.py: invalid syntax (_char_codes.py, line 3)', '_array_like.py: invalid syntax (_array_like.py, line 15)', '_scalars.py: invalid syntax (_scalars.py, line 7)', 'mypy_plugin.py: invalid syntax (mypy_plugin.py, line 118)']"
-metrics.umpyre_stats.total_errors,9
 metrics.workflow_status.last_run_status,success
 metrics.workflow_status.last_success_timestamp,2026-12-23T15:47:51Z
 metrics.workflow_status.recent_failure_count,2
@@ -40,4 +38,4 @@ metrics.coverage.branch_coverage,0.0
 metrics.coverage.statements_covered,0
 metrics.coverage.statements_total,0
 metrics.coverage.error,No coverage file found
-collection_duration_seconds,23.094708681106567
+collection_duration_seconds,23.59095549583435

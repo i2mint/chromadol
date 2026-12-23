@@ -1,5 +1,5 @@
 {
-  "collection_duration_seconds": 23.094708681106567,
+  "collection_duration_seconds": 23.59095549583435,
   "commit_message": "An absent id is a KeyError; tokenizers<1 (#8)\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
   "commit_sha": "98dc3d1426c18d5fdb7c423085de801895ea3d9a",
   "metrics": {
@@ -11,31 +11,19 @@
       "statements_total": 0
     },
     "umpyre_stats": {
-      "comment_lines": 86787,
-      "comment_lines_ratio": 0.03805072201976128,
-      "docs_lines": 310880,
-      "empty_lines": 330651,
-      "empty_lines_ratio": 0.14496997576314524,
-      "errors": [
-        "_adapters.py: invalid syntax. Perhaps you forgot a comma? (_adapters.py, line 95)",
-        "_param_types.py: invalid syntax (_param_types.py, line 100)",
-        "_shape.py: invalid syntax (_shape.py, line 4)",
-        "_dtype_like.py: invalid syntax (_dtype_like.py, line 21)",
-        "_nbit.py: invalid syntax (_nbit.py, line 6)",
-        "_char_codes.py: invalid syntax (_char_codes.py, line 3)",
-        "_array_like.py: invalid syntax (_array_like.py, line 15)",
-        "_scalars.py: invalid syntax (_scalars.py, line 7)",
-        "mypy_plugin.py: invalid syntax (mypy_plugin.py, line 118)"
-      ],
-      "files_analyzed": 5131,
-      "function_lines": 1249139,
-      "function_lines_ratio": 0.5476700525774896,
-      "mean_lines_per_function": 19.20098069355632,
-      "num_classes": 9314,
-      "num_functions": 65056,
+      "comment_lines": 110692,
+      "comment_lines_ratio": 0.03889437814392593,
+      "docs_lines": 495681,
+      "empty_lines": 439385,
+      "empty_lines_ratio": 0.1543888116645186,
+      "files_analyzed": 6092,
+      "function_lines": 1695708,
+      "function_lines_ratio": 0.595829040704661,
+      "mean_lines_per_function": 18.917711633718596,
+      "num_classes": 11569,
+      "num_functions": 89636,
       "pypi_version": "0.1.8",
-      "total_errors": 9,
-      "total_lines": 2280824
+      "total_lines": 2845964
     },
     "wily": {
       "cyclomatic_avg": 0.0,
@@ -54,6 +42,6 @@
   },
   "python_version": "3.10",
   "schema_version": "1.0",
-  "timestamp": "2026-12-23T15:48:22.493672Z",
+  "timestamp": "2026-12-23T15:48:32.524963Z",
   "workflow_status": {}
 }
