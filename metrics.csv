@@ -1,26 +1,30 @@
 metric,value
 schema_version,1.0
-timestamp,2026-12-23T15:43:59.892891Z
-commit_sha,f32497434773977f8d6f28f512e1f53a1b3ef807
-commit_message,Merge f282e8a869d396350ae82ab65e9c7d0a6888147c into e41b02151d7dc3c1d7a43c06a18fc9e73d9c862e
+timestamp,2026-12-23T15:44:27.954558Z
+commit_sha,f282e8a869d396350ae82ab65e9c7d0a6888147c
+commit_message,"tokenizers<1: chromadb's default embedding function fails with 1.0
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
 python_version,3.10
-metrics.umpyre_stats.num_functions,89636
-metrics.umpyre_stats.num_classes,11569
-metrics.umpyre_stats.total_lines,2845953
-metrics.umpyre_stats.empty_lines,439383
-metrics.umpyre_stats.comment_lines,110691
-metrics.umpyre_stats.docs_lines,495671
-metrics.umpyre_stats.function_lines,1695698
-metrics.umpyre_stats.empty_lines_ratio,0.15438870564622817
-metrics.umpyre_stats.comment_lines_ratio,0.038894177099902914
-metrics.umpyre_stats.function_lines_ratio,0.5958278299044292
-metrics.umpyre_stats.mean_lines_per_function,18.917600071399885
-metrics.umpyre_stats.files_analyzed,6092
+metrics.umpyre_stats.num_functions,65056
+metrics.umpyre_stats.num_classes,9314
+metrics.umpyre_stats.total_lines,2280813
+metrics.umpyre_stats.empty_lines,330649
+metrics.umpyre_stats.comment_lines,86786
+metrics.umpyre_stats.docs_lines,310870
+metrics.umpyre_stats.function_lines,1249129
+metrics.umpyre_stats.empty_lines_ratio,0.14496979805008126
+metrics.umpyre_stats.comment_lines_ratio,0.038050467092216676
+metrics.umpyre_stats.function_lines_ratio,0.5476683095019188
+metrics.umpyre_stats.mean_lines_per_function,19.200826979832758
+metrics.umpyre_stats.files_analyzed,5131
 metrics.umpyre_stats.pypi_version,0.1.8
-metrics.workflow_status.last_run_status,failure
-metrics.workflow_status.last_success_timestamp,2026-11-23T07:44:42Z
+metrics.umpyre_stats.errors,"['_adapters.py: invalid syntax. Perhaps you forgot a comma? (_adapters.py, line 95)', '_param_types.py: invalid syntax (_param_types.py, line 100)', '_shape.py: invalid syntax (_shape.py, line 4)', '_dtype_like.py: invalid syntax (_dtype_like.py, line 21)', '_nbit.py: invalid syntax (_nbit.py, line 6)', '_char_codes.py: invalid syntax (_char_codes.py, line 3)', '_array_like.py: invalid syntax (_array_like.py, line 15)', '_scalars.py: invalid syntax (_scalars.py, line 7)', 'mypy_plugin.py: invalid syntax (mypy_plugin.py, line 118)']"
+metrics.umpyre_stats.total_errors,9
+metrics.workflow_status.last_run_status,success
+metrics.workflow_status.last_success_timestamp,2026-12-23T15:44:06Z
 metrics.workflow_status.recent_failure_count,2
-metrics.workflow_status.run_url,https://github.com/i2mint/chromadol/actions/runs/51370181518
+metrics.workflow_status.run_url,https://github.com/i2mint/chromadol/actions/runs/51372060717
 metrics.workflow_status.total_runs_analyzed,10
 metrics.wily.cyclomatic_avg,0.0
 metrics.wily.maintainability_index,0.0
@@ -36,4 +40,4 @@ metrics.coverage.branch_coverage,0.0
 metrics.coverage.statements_covered,0
 metrics.coverage.statements_total,0
 metrics.coverage.error,No coverage file found
-collection_duration_seconds,19.875638008117676
+collection_duration_seconds,19.040676593780518
