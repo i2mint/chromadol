@@ -1,4 +1,4 @@
-> built 2026-12-23 15:49 UTC from b8c90f9 (master) · chromadol 0.1.9. Details: build_info.json
+> built 2026-12-23 16:03 UTC from 9b7290a (master) · chromadol 0.1.10. Details: build_info.json
 
 # index.html.md
 
@@ -568,7 +568,7 @@ accordingly.
 
 # About this build
 
-This documentation was built on **2026-12-23 15:49 UTC** from commit b8c90f9 on branch master, for **chromadol 0.1.9** (from pyproject.toml).
+This documentation was built on **2026-12-23 16:03 UTC** from commit 9b7290a on branch master, for **chromadol 0.1.10** (from pyproject.toml).
 
 #### NOTE
 Nothing suggests a mismatch: the tree was clean at the commit above, and the documented version is the one on PyPI.
@@ -577,9 +577,9 @@ Nothing suggests a mismatch: the tree was clean at the commit above, and the doc
 
 |                     |                                          |
 |---------------------|------------------------------------------|
-| Commit              | b8c90f9c445acdb5da30db34fecefdba8fe1b693 |
+| Commit              | 9b7290af1953e0e47e61748c1fcc1123d96ceb53 |
 | Branch              | master                                   |
-| Tags at this commit | 0.1.9                                    |
+| Tags at this commit | 0.1.10                                   |
 | Working tree        | clean                                    |
 | Remote              | https://github.com/i2mint/chromadol      |
 
@@ -588,9 +588,9 @@ Nothing suggests a mismatch: the tree was clean at the commit above, and the doc
 |              |                                                                               |
 |--------------|-------------------------------------------------------------------------------|
 | Repository   | i2mint/chromadol                                                              |
-| Run          | 51372966516                                                                   |
+| Run          | 51375753948                                                                   |
 | Ref          | refs/heads/master                                                             |
-| Event commit | 98dc3d1426c18d5fdb7c423085de801895ea3d9a (in the history of the built commit) |
+| Event commit | 95e1c80ddea32306f8bc7653ed58e1ee970ed9b1 (in the history of the built commit) |
 
 ## Tools
 
@@ -615,13 +615,13 @@ Nothing suggests a mismatch: the tree was clean at the commit above, and the doc
 
 ## Package on PyPI
 
-Latest release: 0.1.9, the same as the documented version.
+Latest release: 0.1.10, the same as the documented version.
 
 ## Reproduce
 
 ```bash
 git clone https://github.com/i2mint/chromadol && cd chromadol
-git checkout b8c90f9c445acdb5da30db34fecefdba8fe1b693
+git checkout 9b7290af1953e0e47e61748c1fcc1123d96ceb53
 pip install "epythet==0.2.28"
 epythet quickstart . --ignore tests/ scrap/ examples/
 ```

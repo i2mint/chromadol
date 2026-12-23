@@ -1,34 +1,34 @@
 {
   "schema_version": 1,
-  "built_at": "2026-12-23T15:49:50Z",
+  "built_at": "2026-12-23T16:03:05Z",
   "package": {
     "name": "chromadol",
-    "version": "0.1.9",
+    "version": "0.1.10",
     "display_name": "chromadol",
     "source": "pyproject.toml"
   },
   "git": {
     "available": true,
-    "commit": "b8c90f9c445acdb5da30db34fecefdba8fe1b693",
-    "short_commit": "b8c90f9",
+    "commit": "9b7290af1953e0e47e61748c1fcc1123d96ceb53",
+    "short_commit": "9b7290a",
     "branch": "master",
     "tags": [
-      "0.1.9"
+      "0.1.10"
     ],
     "dirty": false,
     "remote_url": "https://github.com/i2mint/chromadol",
-    "commit_url": "https://github.com/i2mint/chromadol/commit/b8c90f9c445acdb5da30db34fecefdba8fe1b693",
+    "commit_url": "https://github.com/i2mint/chromadol/commit/9b7290af1953e0e47e61748c1fcc1123d96ceb53",
     "error": null
   },
   "ci": {
     "provider": "github",
     "repository": "i2mint/chromadol",
-    "sha": "98dc3d1426c18d5fdb7c423085de801895ea3d9a",
+    "sha": "95e1c80ddea32306f8bc7653ed58e1ee970ed9b1",
     "sha_in_history": true,
     "ref": "refs/heads/master",
     "ref_name": "master",
-    "run_id": "51372966516",
-    "run_url": "https://github.com/i2mint/chromadol/actions/runs/51372966516",
+    "run_id": "51375753948",
+    "run_url": "https://github.com/i2mint/chromadol/actions/runs/51375753948",
     "server_url": "https://github.com"
   },
   "tools": {
@@ -62,11 +62,11 @@
   },
   "pypi": {
     "checked": true,
-    "latest": "0.1.9",
+    "latest": "0.1.10",
     "relation": "same",
     "error": null
   },
-  "reproduce": "git clone https://github.com/i2mint/chromadol && cd chromadol\ngit checkout b8c90f9c445acdb5da30db34fecefdba8fe1b693\npip install \"epythet==0.2.28\"\nepythet quickstart . --ignore tests/ scrap/ examples/",
+  "reproduce": "git clone https://github.com/i2mint/chromadol && cd chromadol\ngit checkout 9b7290af1953e0e47e61748c1fcc1123d96ceb53\npip install \"epythet==0.2.28\"\nepythet quickstart . --ignore tests/ scrap/ examples/",
   "warnings": [],
   "alignment": {
     "aligned": true,
