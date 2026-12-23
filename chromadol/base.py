@@ -56,19 +56,23 @@ class ChromaCollection(MutableMapping):
     get_include: tuple[str, ...] | None = None
 
     def __getitem__(self, k: str) -> GetResult:
+        """The record of id ``k`` (``KeyError`` if there is none), or, for a list of ids,
+        the records of those that exist."""
         if self.get_include is None:
-            return self.collection.get(k)
-        return self.collection.get(k, include=list(self.get_include))
+            result = self.collection.get(k)
+        else:
+            result = self.collection.get(k, include=list(self.get_include))
+        if isinstance(k, str) and not result["ids"]:
+            raise KeyError(k)
+        return result
 
     def __len__(self):
         return self.collection.count()
 
     def __contains__(self, k):
-        try:
-            self.collection.get(k)
-            return True
-        except KeyError:
-            return False
+        """Whether id ``k`` exists. (A list of ids is a valid key whatever it holds.)"""
+        found_ids = self.collection.get(k, include=[])["ids"]
+        return not isinstance(k, str) or bool(found_ids)
 
     def __setitem__(self, k: str, v: dict | str):
         return self.collection.upsert(k, **v)

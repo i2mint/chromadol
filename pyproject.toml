@@ -40,6 +40,8 @@ dependencies = [
     "i2",
     "dol",
     "chromadb",
+    # chromadb (1.5.9) needs it, and its default embedding function fails with 1.0
+    "tokenizers<1",
 ]
 
 [project.urls]
