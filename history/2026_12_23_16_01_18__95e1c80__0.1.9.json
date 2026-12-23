@@ -1,0 +1,47 @@
+{
+  "collection_duration_seconds": 1.2315080165863037,
+  "commit_message": "A string can be written as a record's document (#9)\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+  "commit_sha": "95e1c80ddea32306f8bc7653ed58e1ee970ed9b1",
+  "metrics": {
+    "coverage": {
+      "branch_coverage": 0.0,
+      "error": "No coverage file found",
+      "line_coverage": 0.0,
+      "statements_covered": 0,
+      "statements_total": 0
+    },
+    "umpyre_stats": {
+      "comment_lines": 103,
+      "comment_lines_ratio": 0.11935110081112399,
+      "docs_lines": 136,
+      "empty_lines": 203,
+      "empty_lines_ratio": 0.23522595596755505,
+      "files_analyzed": 5,
+      "function_lines": 407,
+      "function_lines_ratio": 0.4716106604866744,
+      "mean_lines_per_function": 9.044444444444444,
+      "num_classes": 9,
+      "num_functions": 45,
+      "pypi_version": "0.1.9",
+      "total_lines": 863
+    },
+    "wily": {
+      "cyclomatic_avg": 0.0,
+      "error": "wily report failed: Usage: wily report [OPTIONS] FILE [METRICS]...\nTry 'wily report --help' for help.\n\nError: Invalid value for '-f' / '--format': 'json' is not one of 'CONSOLE', 'HTML'.\n",
+      "files_analyzed": 0,
+      "maintainability_index": 0.0,
+      "total_loc": 0
+    },
+    "workflow_status": {
+      "last_run_status": "success",
+      "last_success_timestamp": "2026-12-23T15:52:50Z",
+      "recent_failure_count": 2,
+      "run_url": "https://github.com/i2mint/chromadol/actions/runs/51373737094",
+      "total_runs_analyzed": 10
+    }
+  },
+  "python_version": "3.10",
+  "schema_version": "1.0",
+  "timestamp": "2026-12-23T16:01:17.486846Z",
+  "workflow_status": {}
+}
