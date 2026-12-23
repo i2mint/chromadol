@@ -1,0 +1,59 @@
+{
+  "collection_duration_seconds": 15.48945665359497,
+  "commit_message": "A string can be written as a record's document\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+  "commit_sha": "16f8ec32da8533b017f2035217458995896e32e4",
+  "metrics": {
+    "coverage": {
+      "branch_coverage": 0.0,
+      "error": "No coverage file found",
+      "line_coverage": 0.0,
+      "statements_covered": 0,
+      "statements_total": 0
+    },
+    "umpyre_stats": {
+      "comment_lines": 86787,
+      "comment_lines_ratio": 0.03805068865402271,
+      "docs_lines": 310880,
+      "empty_lines": 330651,
+      "empty_lines_ratio": 0.1449698486425532,
+      "errors": [
+        "mypy_plugin.py: invalid syntax (mypy_plugin.py, line 118)",
+        "_dtype_like.py: invalid syntax (_dtype_like.py, line 21)",
+        "_array_like.py: invalid syntax (_array_like.py, line 15)",
+        "_shape.py: invalid syntax (_shape.py, line 4)",
+        "_scalars.py: invalid syntax (_scalars.py, line 7)",
+        "_char_codes.py: invalid syntax (_char_codes.py, line 3)",
+        "_nbit.py: invalid syntax (_nbit.py, line 6)",
+        "_param_types.py: invalid syntax (_param_types.py, line 100)",
+        "_adapters.py: invalid syntax. Perhaps you forgot a comma? (_adapters.py, line 95)"
+      ],
+      "files_analyzed": 5131,
+      "function_lines": 1249141,
+      "function_lines_ratio": 0.5476704492144513,
+      "mean_lines_per_function": 19.201011436301034,
+      "num_classes": 9314,
+      "num_functions": 65056,
+      "pypi_version": "0.1.8",
+      "total_errors": 9,
+      "total_lines": 2280826
+    },
+    "wily": {
+      "cyclomatic_avg": 0.0,
+      "error": "wily report failed: Usage: wily report [OPTIONS] FILE [METRICS]...\nTry 'wily report --help' for help.\n\nError: Invalid value for '-f' / '--format': 'json' is not one of 'CONSOLE', 'HTML'.\n",
+      "files_analyzed": 0,
+      "maintainability_index": 0.0,
+      "total_loc": 0
+    },
+    "workflow_status": {
+      "last_run_status": "success",
+      "last_success_timestamp": "2026-12-23T15:50:40Z",
+      "recent_failure_count": 2,
+      "run_url": "https://github.com/i2mint/chromadol/actions/runs/51373645673",
+      "total_runs_analyzed": 10
+    }
+  },
+  "python_version": "3.10",
+  "schema_version": "1.0",
+  "timestamp": "2026-12-23T15:52:00.696153Z",
+  "workflow_status": {}
+}
