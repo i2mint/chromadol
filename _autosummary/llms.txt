@@ -2,7 +2,6 @@
 
 > Data Object Layer for ChromaDB
 
-
 ## Pages in this subsection
 
 - [chromadol](chromadol.html.md): Data Object Layer (DOL) for ChromaDB

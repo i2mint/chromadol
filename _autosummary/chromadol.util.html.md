@@ -75,7 +75,7 @@ Get a `{argname: argval, ...}` dict from the args and kwargs of a function call.
 {'x': 1, 'y': 2, 'z': 3}
 ```
 
-### chromadol.util.mapped_list(func, iterable=None, , max_workers=1)
+### chromadol.util.mapped_list(func, iterable=None, `*`, max_workers=1)
 
 Like builtin map, but returns a list,
 and if iterable is None, returns a partial function that can directly be applied
